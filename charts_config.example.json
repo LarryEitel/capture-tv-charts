@@ -1,0 +1,69 @@
+{
+    "symbol": "NQ",
+    "mode": "scalping",
+    "modes": {
+        "scalping": {
+            "charts": [
+                {
+                    "url": "https://www.tradingview.com/chart/YOUR_15M_CHART_ID/",
+                    "filename": "m15.png",
+                    "timeframe": "15m"
+                },
+                {
+                    "url": "https://www.tradingview.com/chart/YOUR_5M_CHART_ID/",
+                    "filename": "m5.png",
+                    "timeframe": "5m"
+                },
+                {
+                    "url": "https://www.tradingview.com/chart/YOUR_1M_CHART_ID/",
+                    "filename": "m1.png",
+                    "timeframe": "1m"
+                }
+            ]
+        },
+        "intraday": {
+            "charts": [
+                {
+                    "url": "https://www.tradingview.com/chart/YOUR_4H_CHART_ID/",
+                    "filename": "h4.png",
+                    "timeframe": "4H"
+                },
+                {
+                    "url": "https://www.tradingview.com/chart/YOUR_1H_CHART_ID/",
+                    "filename": "h1.png",
+                    "timeframe": "1H"
+                },
+                {
+                    "url": "https://www.tradingview.com/chart/YOUR_30M_CHART_ID/",
+                    "filename": "m30.png",
+                    "timeframe": "30m"
+                }
+            ]
+        },
+        "swing": {
+            "charts": [
+                {
+                    "url": "https://www.tradingview.com/chart/YOUR_1D_CHART_ID/",
+                    "filename": "d1.png",
+                    "timeframe": "1D"
+                },
+                {
+                    "url": "https://www.tradingview.com/chart/YOUR_4H_CHART_ID/",
+                    "filename": "h4.png",
+                    "timeframe": "4H"
+                },
+                {
+                    "url": "https://www.tradingview.com/chart/YOUR_1H_CHART_ID/",
+                    "filename": "h1.png",
+                    "timeframe": "1H"
+                }
+            ]
+        }
+    },
+    "crop": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+    }
+}

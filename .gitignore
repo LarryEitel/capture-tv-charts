@@ -1,0 +1,43 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency directories
+vendor/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Browser profile (contains session data)
+.browser_profile_go/
+
+# Output charts directory
+charts/
+
+# User config (keep example only)
+charts_config.json
+
+# Discord message draft
+discord_msg.md
+
+# Debug and log files
+*.log
+debug.txt
